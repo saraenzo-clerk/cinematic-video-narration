@@ -1,8 +1,9 @@
-# Voiceover draft v5: "Road to Kapit" (narrator, third person, timed to the Lyria track)
+# Voiceover draft v6: "Road to Kapit" (narrator, third person, timed to the Lyria track)
 v2 (17 Dec): third person at Brinz's ask. The rider is never given a pronoun.
 v3 (17 Dec): the personal memory is replaced by documented native history, the river wars and Temenggong Koh Jubang. Nothing is a made-up quote.
 v4 (17 Dec): emotion tags for the voice, and a sound-effects layer on top of the existing SFX.
 v5 (17 Dec): English plus one Iban line (Brinz's pick). The closing line is now in Iban; the English title stays on screen.
+v6 (17 Dec): the Iban line is now "How's life in Kapit?" in Iban, with a small English caption, to reach Iban viewers.
 About 125 words. Times follow the Lyria prompt structure.
 
 ## Script with emotion tags
@@ -22,7 +23,7 @@ If you read it yourself on your phone, treat the tags as acting notes and don't 
 | 0:58-1:03 | 5 countdown hits | (no voice) | 5 . 4 . 3 . 2 . 1 or 5 quick road shots |
 | 1:03 | silence | (no voice) | black |
 | 1:04 | BOOM | (no voice) | KAPIT |
-| 1:05-1:10 | tail | [warm, proud, unhurried] Selamat datai ke Kapit. | ROAD TO KAPIT, then Albrinz Juki (optional) |
+| 1:05-1:10 | tail | [warm, curious, unhurried] Baka ni pengidup di Kapit? (Iban, wording to be confirmed by Brinz) | small English caption: "How's life in Kapit?"; ROAD TO KAPIT title; Albrinz Juki (optional) |
 
 ### Paste-ready text (one line = one take, so each can be timed on its own)
 ```
@@ -33,9 +34,9 @@ If you read it yourself on your phone, treat the tags as acting notes and don't 
 [serious storyteller] In 1915, Baleh longhouses were warned never to travel above Kapit without a large party. [break] [quieter, ominous] War boats still ruled the river. [break] [solemn] In 1924, at Kapit's ironwood fort, Iban, Kayan, Kenyah and Kajang made peace.
 [whispering] One chief carried both worlds.
 [proud, rising intensity] Temenggong Koh Jubang. [break] Born in 1870, in the age of war boats. The first paramount chief of the Iban, he kept that peace for over thirty years. [break] [powerful, slow] Same river. [break] Same jungle.
-[warm, proud, unhurried] Selamat datai ke Kapit.
+[warm, curious, unhurried] Baka ni pengidup di Kapit?
 ```
-Iban line: "Selamat datai ke Kapit" means "Welcome to Kapit". If you voice it yourself, say it as you would at home; an AI voice may need it respelled, for example "seh-LAH-mat DAH-tai keh KAH-pit". Spare Iban line if you prefer: "Agi idup, agi ngelaban."
+Iban line: Brinz chose "How's life in Kapit?" spoken in Iban with a small English caption (17 Dec). "Baka ni pengidup di Kapit?" is Claude's draft and must be checked by Brinz before use. An AI voice may need it respelled the way it is said at home. The caption is small, lower third, white with a soft shadow, on screen for the whole line.
 Pronunciation to check on the first take: Temenggong (teh-MENG-gong), Kenyah (KEN-yah), Kajang (KAH-jahng), Baleh (BAH-leh). If the voice gets one wrong, respell it that way in the line.
 Timing risk: the 0:24-0:40 line is the longest (37 words in 16 s). If a take runs long, drop "[break]" before "[solemn]" first.
 
