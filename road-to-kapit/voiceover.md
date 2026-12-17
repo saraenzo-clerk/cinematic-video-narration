@@ -1,7 +1,8 @@
-# Voiceover draft v4: "Road to Kapit" (narrator, third person, timed to the Lyria track)
+# Voiceover draft v5: "Road to Kapit" (narrator, third person, timed to the Lyria track)
 v2 (17 Dec): third person at Brinz's ask. The rider is never given a pronoun.
 v3 (17 Dec): the personal memory is replaced by documented native history, the river wars and Temenggong Koh Jubang. Nothing is a made-up quote.
 v4 (17 Dec): emotion tags for the voice, and a sound-effects layer on top of the existing SFX.
+v5 (17 Dec): English plus one Iban line (Brinz's pick). The closing line is now in Iban; the English title stays on screen.
 About 125 words. Times follow the Lyria prompt structure.
 
 ## Script with emotion tags
@@ -21,7 +22,7 @@ If you read it yourself on your phone, treat the tags as acting notes and don't 
 | 0:58-1:03 | 5 countdown hits | (no voice) | 5 . 4 . 3 . 2 . 1 or 5 quick road shots |
 | 1:03 | silence | (no voice) | black |
 | 1:04 | BOOM | (no voice) | KAPIT |
-| 1:05-1:10 | tail | [quiet, satisfied] Road to Kapit. | Albrinz Juki (optional) |
+| 1:05-1:10 | tail | [warm, proud, unhurried] Selamat datai ke Kapit. | ROAD TO KAPIT, then Albrinz Juki (optional) |
 
 ### Paste-ready text (one line = one take, so each can be timed on its own)
 ```
@@ -32,8 +33,9 @@ If you read it yourself on your phone, treat the tags as acting notes and don't 
 [serious storyteller] In 1915, Baleh longhouses were warned never to travel above Kapit without a large party. [break] [quieter, ominous] War boats still ruled the river. [break] [solemn] In 1924, at Kapit's ironwood fort, Iban, Kayan, Kenyah and Kajang made peace.
 [whispering] One chief carried both worlds.
 [proud, rising intensity] Temenggong Koh Jubang. [break] Born in 1870, in the age of war boats. The first paramount chief of the Iban, he kept that peace for over thirty years. [break] [powerful, slow] Same river. [break] Same jungle.
-[quiet, satisfied] Road to Kapit.
+[warm, proud, unhurried] Selamat datai ke Kapit.
 ```
+Iban line: "Selamat datai ke Kapit" means "Welcome to Kapit". If you voice it yourself, say it as you would at home; an AI voice may need it respelled, for example "seh-LAH-mat DAH-tai keh KAH-pit". Spare Iban line if you prefer: "Agi idup, agi ngelaban."
 Pronunciation to check on the first take: Temenggong (teh-MENG-gong), Kenyah (KEN-yah), Kajang (KAH-jahng), Baleh (BAH-leh). If the voice gets one wrong, respell it that way in the line.
 Timing risk: the 0:24-0:40 line is the longest (37 words in 16 s). If a take runs long, drop "[break]" before "[solemn]" first.
 
@@ -82,6 +84,6 @@ Your own recordings sound the most real and cost nothing. Fish Audio can also ma
 ## Open
 - Koh Jubang is a real man whose family is still prominent in Kapit. Naming him is public history; the AI face at 0:40 must not be made to look like him. Unnamed version if preferred: 0:42 line becomes "Born in the age of war boats, he lived to keep the peace for over thirty years."
 - Vehicle: a 4x4 pickup (Brinz, 17 Dec). Colour and model still to confirm for the Veo prompts.
-- Language: English as drafted; can do Malay or mix in Iban lines.
+- Language: English plus one Iban line (Brinz, 17 Dec). Brinz to confirm the Iban wording.
 - Who voices: Brinz will choose the voice (17 Dec). The tags work for Fish Audio S2; read them as acting notes for any other voice.
 - New SFX: Brinz will upload his own (17 Dec).
