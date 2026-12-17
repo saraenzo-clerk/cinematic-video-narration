@@ -81,6 +81,7 @@ Your own recordings sound the most real and cost nothing. Fish Audio can also ma
 
 ## Open
 - Koh Jubang is a real man whose family is still prominent in Kapit. Naming him is public history; the AI face at 0:40 must not be made to look like him. Unnamed version if preferred: 0:42 line becomes "Born in the age of war boats, he lived to keep the peace for over thirty years."
-- Vehicle (type, model, colour), for the Veo prompts and the engine sound.
+- Vehicle: a 4x4 pickup (Brinz, 17 Dec). Colour and model still to confirm for the Veo prompts.
 - Language: English as drafted; can do Malay or mix in Iban lines.
-- Who voices: you on your phone (warmest for a vlog) or an AI voice (Fish Audio costs credits, so only on your yes).
+- Who voices: Brinz will choose the voice (17 Dec). The tags work for Fish Audio S2; read them as acting notes for any other voice.
+- New SFX: Brinz will upload his own (17 Dec).
