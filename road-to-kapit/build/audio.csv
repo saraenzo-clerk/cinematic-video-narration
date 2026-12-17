@@ -1,0 +1,35 @@
+kind,at,file,gain_or_end,note
+music,0.0,audio\music.mp3,0.9,Lyria track (ducked under the voice)
+vo,0.5,audio\vo\vo01.wav,1.0,Before the road
+vo,8.0,audio\vo\vo02.wav,1.0,Not long ago Kapit was an island
+vo,16.0,audio\vo\vo03.wav,1.0,Then came the road
+vo,17.0,audio\vo\vo04.wav,1.0,And one rider. Baleh to Kapit
+vo,24.0,audio\vo\vo05.wav,1.0,In 1915 ... made peace
+vo,40.0,audio\vo\vo06.wav,1.0,One chief carried both worlds (whisper)
+vo,42.0,audio\vo\vo07.wav,1.0,Temenggong Koh Jubang ... Same jungle
+vo,65.2,audio\vo\vo08.wav,1.0,Baka ni pengidup di Kapit?
+sfx,0.0,audio\sfx\jungle_dawn.wav,0.5,new
+sfx,0.0,audio\sfx\river_boat.wav,0.5,new
+sfx,8.0,audio\sfx\tick_suspense.wav,0.4,existing
+sfx,15.0,audio\sfx\engine_start.wav,0.8,new
+sfx,15.5,audio\sfx\whoosh_fast.wav,0.7,existing
+sfx,16.0,audio\sfx\impact_deep.wav,1.0,existing
+sfx,16.0,audio\sfx\tyres_wind.wav,0.5,new
+sfx,24.0,audio\sfx\whoosh_cinematic.wav,0.7,existing
+sfx,24.0,audio\sfx\paddles.wav,0.5,new
+sfx,36.0,audio\sfx\gong.wav,0.6,existing
+sfx,40.0,audio\sfx\rain_thunder.wav,0.5,new
+sfx,52.0,audio\sfx\sfx-riser.wav,0.8,existing
+sfx,58.0,audio\sfx\bass_hit.wav,0.5,existing (hit 1)
+sfx,59.0,audio\sfx\bass_hit.wav,0.5,existing (hit 2)
+sfx,60.0,audio\sfx\bass_hit.wav,0.5,existing (hit 3)
+sfx,61.0,audio\sfx\bass_hit.wav,0.5,existing (hit 4)
+sfx,62.0,audio\sfx\bass_hit.wav,0.5,existing (hit 5)
+sfx,62.0,audio\sfx\tyre_squeal.wav,0.6,new
+sfx,64.0,audio\sfx\sfx-bass-slam.wav,1.0,existing
+sfx,65.0,audio\sfx\kapit_wharf.wav,0.5,new
+title,21.0,titles\t1_baleh_kapit.png,24.0,BALEH to KAPIT
+title,42.3,titles\t2_koh_jubang.png,46.0,Lower-third
+title,64.0,titles\t3_kapit.png,65.0,KAPIT on the boom
+title,65.3,titles\t4_road_to_kapit.png,70.0,End title
+title,65.4,titles\t5_caption.png,69.6,Caption for the Iban line

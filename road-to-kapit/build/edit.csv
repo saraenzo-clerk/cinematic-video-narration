@@ -1,0 +1,26 @@
+order,start,dur,file,in,amb,label
+01,0.0,4.0,clips\AI-1.mp4,2.0,0.6,Mist lifts off the Baleh (or your own drone)
+02,4.0,4.0,clips\AI-2.mp4,3.5,0.6,River stones and hornbill
+03,8.0,4.0,clips\AI-3.mp4,1.5,0.5,Express boat up the Rajang
+04,12.0,3.5,clips\AI-4.mp4,2.0,1.0,Empty jetty at dusk
+05,15.5,0.5,own\05_key.mp4,0.0,0.8,Key turns and dashboard lights up
+06,16.0,2.0,clips\AI-5.mp4,1.6,0.6,Tyre slams the puddle (the drop)
+07,18.0,3.0,clips\AI-6.mp4,2.0,0.5,Pickup bursts out of the jungle
+08,21.0,3.0,own\08_topdown.mp4,0.0,0.0,Top-down drone with BALEH to KAPIT title
+09,24.0,4.0,clips\AI-7.mp4,2.0,0.5,Longboat crew paddling upriver
+10,28.0,4.0,clips\AI-8.mp4,4.0,0.5,Longboats round the bend at dusk
+11,32.0,4.0,clips\AI-9.mp4,3.0,0.5,Ironwood fort
+12,36.0,4.0,clips\AI-10.mp4,2.0,0.5,Hands clasp over the mat
+13,40.0,2.0,clips\AI-11.mp4,7.0,0.7,Elder in shadow with rain
+14,42.0,4.0,own\14_river_drone.mp4,0.0,0.0,River drone with Koh Jubang lower-third
+15,46.0,4.0,own\15_dashcam.mp4,0.0,0.4,Dash cam fast bends
+16,50.0,4.0,clips\AI-12.mp4,2.0,0.5,Creek crossing
+17,54.0,4.0,clips\AI-13.mp4,4.0,0.4,Drone pull-up to river and jungle
+18,58.0,1.0,own\18a_wheel.mp4,0.0,0.5,Hit 1 steering wheel
+19,59.0,1.0,own\18b_mirror.mp4,0.0,0.5,Hit 2 mirror
+20,60.0,1.0,own\18c_gear.mp4,0.0,0.5,Hit 3 gear stick
+21,61.0,1.0,own\18d_wipers.mp4,0.0,0.5,Hit 4 wipers
+22,62.0,1.0,clips\AI-14.mp4,4.0,0.5,Hit 5 KAPIT sign
+23,63.0,1.0,BLACK,0.0,0.0,Silence
+24,64.0,1.0,own\20_kapit_town.mp4,0.0,0.0,KAPIT from above (the boom)
+25,65.0,5.0,own\21_waterfront.mp4,0.0,0.5,Pickup at the waterfront at sunset
